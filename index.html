@@ -336,9 +336,9 @@ function checkPassword() {
 
   if (entered === correctPassword) {
 
-    sessionStorage.setItem("tarotAccess", "true");
-
     document.getElementById("passwordScreen").style.display = "none";
+
+    document.getElementById("passwordInput").value = "";
 
   } else {
 
@@ -346,12 +346,6 @@ function checkPassword() {
       "Incorrect password. Try again.";
 
   }
-
-}
-
-if (sessionStorage.getItem("tarotAccess") === "true") {
-
-  document.getElementById("passwordScreen").style.display = "none";
 
 }
 
